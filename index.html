@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet">
+  
+  <title> E-commerce product page</title>
+
+
+</head>
+<body>
+
+  <div class="main flex" style="position: relative;">
+      <img src="arrow-left.png" alt="" style="width:25px;height: 25px; position: absolute;top: 5%;left: 5%;">
+        <div class="container flex flex-center">
+            <div class="image-side flex flex-center">
+              <div class="img-container flex flex-center">
+
+                <img class="main-image" src="thumbnail.jpg" alt="" id="thumbnail">
+                <div class="buttons">
+                     <img onclick="previous()" class="left" src="left-arrow.png" alt="">
+                <img onclick="change()" class="right" src="right-arrow.png" alt="">
+                </div>
+               
+                <div class="change-img flex">
+                  <img onclick="slideone()" src="thumbnail.jpg" alt="">
+                  <img onclick="slidetwo()" src="compare.webp" alt="">
+                  <img onclick="slidethree()" src="aboutproduct.webp" alt="">
+                  <img onclick="slidefour()" src="four.webp" alt="">
+                </div>
+              </div>
+            </div>
+            <div class="text-side flex flex-center">
+                <div class="text-container">
+                      <span class="font">Superyou Company</span>
+                      <h1 class="font"> Superyou Multigrain Protein Chips </h1>
+                      <p class="font">Superyou Multigrain Protein Chips are a healthy snacking option made from a blend of multigrains and enriched with protein, offering a crunchy and guilt-free alternative to regular potato chips. They’re baked, not fried, and deliver a good balance of taste and nutrition, making them perfect for those looking to enjoy snacks while staying fitness-focused.</p>
+                      <div class="price">
+                        <div class="sub-prices flex ">
+                        <img src="rupee.png" alt="">
+                        <span class="font" id="price">440</span>
+                        <span class="discountprice font">550</span>
+                        <div class="discount font flex flex-center"> 20% Off </div>
+                        </div>
+                        
+
+                        </div>
+                        <div id="coupon" class="coupon flex">
+                          <div class="font" id="font">
+                               <span>1 coupon available <span class="coupontxt"> H219E </span> for 5% discount</span>
+                          </div>
+                           <button id="btn" onclick="applied()">Apply Now</button>
+                        </div>
+                        <div class="q-add flex" style="gap: 20px;">
+                              <div class="quantity-container flex flex-center">
+                                  <button onclick="decrease()" class="flex flex-center">
+                                    <img src="icon-minus.svg" alt="">
+                                  </button>
+                                  <span id="quantity" class="font" style="font-size: 13px;font-weight:500;">
+                                    1
+                                  </span>
+                                  <button onclick="increase()" class="flex flex-center">
+                                    <img src="icon-plus.svg" alt="">
+                                  </button>
+                        </div>
+                        <div class="addtocart">
+                            <button onclick="addtocart()"  class="font flex flex-center" style="gap: 5px;">
+                              <img style="width: 17px;height:17px;" src="shopping-bag.png" alt="">
+                              Add To Cart 
+                            </button>
+                        </div>
+
+                        </div>
+                      <div class="term-condition font">
+                        <p>Terms & Conditions:</p>
+                        <p class="size">Products are subject to availability and may be modified or discontinued at any time without prior notice.</p>
+                        <p class="size">All prices are subject to change, and full payment must be completed before order processing or shipment.</p>
+                        <p class="size">Returns or refunds are only applicable for damaged or defective products and must be requested within the specified return period.</p>
+                      </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+          <div id="added" class="added flex flex-center" style="width: 220px;height: 30px;position: absolute; bottom: 10%;right:5%;background-color:  hsla(26, 100%, 55%, 0.857);z-index: 5;color: white; border-radius: 3px;">
+              Item is added to cart!
+  </div>
+  
+</body>
+</html>

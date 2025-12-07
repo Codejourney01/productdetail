@@ -1,0 +1,299 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.flex{
+    display: flex;
+}
+.flex-center{
+    align-items: center;
+    justify-content: center;
+}
+.flex-between{
+    align-items: center;
+    justify-content: space-between;
+}
+.font{
+    font-family: "Kumbh sans";
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    animation: fade 0.3s 1 ease-in-out;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    max-width: 1400px;
+    padding-top: 20px;
+    width: 95%;
+}
+.image-side{
+    width: 50%; 
+}
+.text-side{
+    width:50%;
+    flex-direction: column;
+}
+.img-container{
+    width: 100%;
+    flex-direction: column;
+}
+.text-container{
+    width: 100%;
+    height: 400px;
+    flex-direction: column;
+}
+
+.main-image{
+    width: 100%;
+    position: relative;
+    max-width: 400px;
+    height:400px;
+    border-radius: 5px;
+}
+.fade{
+    animation: fade 1s 1 ease-in-out !important;
+
+}
+.change-img{
+    gap: 10px;
+    padding-top: 20px;
+
+}
+.change-img img{
+    width: 80px;
+    height: 80px;
+}
+.left,.right{
+    display: none;
+}
+.left{
+    width: 15px;
+    height: 15px;
+}
+.right{
+    width: 15px;
+    height: 15px;
+}
+.left{
+    position: absolute;
+    top:22%;
+    left: 5%;
+}
+.right{
+    position: absolute;
+    top: 22%;
+    right: 5%;
+}
+.text-container h1{
+    padding-top: 5px;
+        font-size: clamp(1rem,2vw,2rem);
+}
+.text-container span{
+    font-size: 12px;
+    color: grey;
+}
+.text-container p{
+    font-size: 13px;
+    color: grey;
+    width: 70%;
+    text-align: justify;
+    padding-top: 12px;
+}
+.size{
+    font-size: 9px !important;
+}
+
+@keyframes fade {
+        0%{
+            opacity: 0;
+        }
+        100%{
+            opacity: 1;
+        }
+}
+.price{
+    padding-top: 25px;
+}
+.sub-prices{
+    align-items: center;
+    padding-bottom: 5px;
+}
+.discount{
+    width: 80px;
+    height: 20px;
+    margin-left: 10px;
+    font-size: 11px;
+    background-color: #ff7d1a;
+    color: white;
+    border-radius: 3px;
+}
+.sub-prices span{
+    color: black !important;
+    font-size: clamp(0.9rem,1.6vw,1.8rem);
+}
+
+.price img{
+    width: 30px;
+    height: 30px;
+}
+.discountprice{
+    padding-left: 10px;
+    font-size: 12px !important;
+    color: gray !important;
+    text-decoration: line-through;
+}
+.coupontxt{
+    color: hsl(26, 100%, 55%) !important;
+    font-weight: 500;
+}
+.coupon{
+    margin-top: 5px;
+    animation: up 1s infinite ease-in-out;
+}
+.coupon span{
+    font-weight: 500 !important;
+}
+.coupon button{
+    margin-left: 5px;
+    background-color: none;
+    border-radius: 3px;
+    background:none;
+    color: hsl(26, 100%, 55%);
+    font-size: 9px;
+    padding: 5px 5px;
+    cursor: pointer;
+    border: 2px dotted hsl(26, 100%, 55%);
+
+}
+
+.quantity-container{
+    width: 130px;
+    background-color: hsl(230, 60%, 98%);
+    border-radius: 3px;
+    height: 28px;
+    gap: 30px;
+}
+.quantity-container button{
+    border: none;
+    background: none;
+    cursor: pointer;
+
+}
+.q-add{
+    padding-top: 20px;
+}
+.addtocart button{
+        border: none;
+        border-radius: 3px;
+        color: white;
+        background-color: hsl(26, 100%, 55%);
+        padding: 5px 0px;
+        width: 130px;
+        cursor: pointer;
+}
+.addtocart button:hover{
+    background-color: black;
+    color:white;
+    transition: 0.3s ease-in;
+}
+.coupon{
+    font-size: 11px;
+    color: hsl(26, 100%, 55%);
+}
+.term-condition p{
+    color: gray;
+    font-size: 11px;
+}
+.imagesize{
+    width: 200px !important;
+    height: 200px !important;
+}
+
+.added{
+    display: none;
+    animation: fade 0.3s ease-in;
+}
+@keyframes up {
+        0%{
+            transform: translateY(0px);
+        }
+        50%{
+            transform: translateY(5px);
+        }
+        100%{
+            transform: translateY(0px);
+        }
+}
+
+
+@media only screen and (max-width:568px) {
+    .left,.right{
+        display: block;
+    }
+    .container{
+        width: 100%;
+        padding-top: 40px;
+        flex-direction: column;
+    }
+    .image-side,.text-side{
+        width: 100%;
+        padding-top:0px;
+    }
+    .main-image{
+        width: 200px;
+        height: 250px;
+    }
+    .text-container,.term-condition{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .img-container{
+        height: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .change-img{
+        display: none;
+    }
+    .text-container p{
+        font-size: 9px;
+        width: 80%;
+        padding-top: 8px;
+    }
+    .coupon span{
+        font-size: 9px;
+    }
+    .coupon button{
+        padding: 3px 3px;
+    }
+    .q-add{
+        flex-direction: column;
+    }
+    .size{
+        font-size: 7px !important;
+    }
+    .term-condition{
+        padding-top: 10px;
+    }
+    .price{
+        padding-top: 22px;
+    }
+    .q-add{
+        padding-top: 16px;
+    }
+    .added{
+        font-size: 9px !important;
+        width: 100px !important;
+        bottom: 3% !important;
+    }
+    
+}
+
+@media only screen and (min-width:768px) and (max-width:1024px) {
+    
+}
